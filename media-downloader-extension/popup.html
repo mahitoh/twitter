@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media Downloader</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 280px;
+      padding: 16px;
+      margin: 0;
+      background: #1a1a2e;
+      color: #eaeaea;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: #e94560;
+    }
+    p {
+      font-size: 13px;
+      margin: 0 0 12px;
+      line-height: 1.5;
+    }
+    .status {
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 4px;
+      background: #16213e;
+      border-left: 3px solid #e94560;
+    }
+    a {
+      color: #e94560;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h2>🎬 Media Downloader</h2>
+  <p>
+    Play a video or audio on <strong>YouTube</strong> or <strong>X&nbsp;(Twitter)</strong>
+    to automatically trigger a download via your local server.
+  </p>
+  <div class="status">
+    Make sure the local server is running:<br />
+    <code>cd downloader-server &amp;&amp; npm start</code>
+  </div>
+  <p style="margin-top:12px;font-size:11px;">
+    Server listening on <a href="http://localhost:5000" target="_blank">localhost:5000</a>
+  </p>
+</body>
+</html>
